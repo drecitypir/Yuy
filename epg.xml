@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv generator-info-name="PryceVision">
+
+    <!-- CHANNEL INFO -->
+    <channel id="NBA1.cy">
+        <display-name>NBA Pass 1</display-name>
+    </channel>
+
+    <!-- 5:00 PM – 7:00 PM : NO SCHEDULE -->
+    <programme start="20251115170000 -0500" stop="20251115190000 -0500" channel="NBA1.cy">
+        <title>No Schedule</title>
+        <desc>No scheduled programming during this time block.</desc>
+    </programme>
+
+    <!-- 7:00 PM – 9:30 PM : ACTUAL GAME -->
+    <programme start="20251115190000 -0500" stop="20251115213000 -0500" channel="NBA1.cy">
+        <title>Oklahoma City Thunder at Charlotte Hornets</title>
+        <desc>Live NBA coverage: Oklahoma City Thunder vs Charlotte Hornets.</desc>
+    </programme>
+
+    <!-- 9:30 PM – 9:30 AM : NO SCHEDULE -->
+    <programme start="20251115213000 -0500" stop="20251116093000 -0500" channel="NBA1.cy">
+        <title>No Schedule</title>
+        <desc>No scheduled programming during this time block.</desc>
+    </programme>
+
+</tv>
